@@ -57,6 +57,10 @@
 #define COLOR_RESOLUTION 256 //[1 2 3 4 5 6 7 8 12 16 24 32 48 64 128 256]
 #define COLOR_DITERING -1 //[-1 1 2]
 
+#define GUI_EFFECTS
+//#define GUI_TINT
+#define GUI_PIXEL 0 //[-1 0 1]
+
 const float PI = 3.1415926535897932384626433832795;
 const float PI2 = 6.283185307179586476925286766559;
 
@@ -76,6 +80,8 @@ const float PI2 = 6.283185307179586476925286766559;
 #ifdef DISCARD_SKY
 #endif
 #ifdef DYNAMIC_FOG
+#endif
+#ifdef GUI_TINT
 #endif
 
 // Force settings to be disabled for whne not using Iris
